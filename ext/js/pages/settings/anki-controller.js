@@ -1321,7 +1321,8 @@ class AnkiCardController {
         const markerAliases = new Map([
             ['expression', ['phrase', 'term', 'word', 'vocabkanji']],
             ['reading', ['expression-reading', 'term-reading', 'word-reading']],
-            ['furigana', ['expression-furigana', 'term-furigana', 'word-furigana', 'vocabfurigana']],
+            ['furigana', ['term-furigana', 'word-furigana']],
+            ['furigana-plain', ['expression-furigana', 'vocabfurigana']],
             ['glossary', ['definition', 'meaning', 'vocabdef']],
             ['audio', ['sound', 'word-audio', 'term-audio', 'expression-audio', 'vocabaudio']],
             ['dictionary', ['dict', 'notes']],
