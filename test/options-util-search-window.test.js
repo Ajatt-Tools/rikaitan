@@ -57,13 +57,32 @@ describe('OptionsUtil search page window options', () => {
             general.searchPageWindowState = 'fullscreen';
         }
 
-        const updatedOptions = await optionsUtil.update(options);
+        const updatedOptions = await optionsUtil.update(options, 78);
 
         expect(updatedOptions.version).toBe(78);
         expect(getSearchPageWindowOptions(updatedOptions)).toStrictEqual([
             {openSearchPageInNewWindow: true, searchPageWindowType: 'normal', searchPageWindowState: 'normal'},
             {openSearchPageInNewWindow: true, searchPageWindowType: 'normal', searchPageWindowState: 'normal'},
         ]);
+    });
+
+    test('UpdateVersion79 disables double-click scanning without resetting search window preferences', async () => {
+        const optionsUtil = await createOptionsUtil();
+        const options = optionsUtil.getDefault();
+        options.version = 78;
+        options.profiles.push(structuredClone(options.profiles[0]));
+        options.profiles[1].options.general.searchPageWindowType = 'popup';
+        const expectedWindows = getSearchPageWindowOptions(options);
+        for (const {options: {scanning}} of options.profiles) {
+            // A valid non-default value distinguishes the migration from schema defaulting.
+            scanning.scanOnDoubleClick = true;
+        }
+
+        const updatedOptions = await optionsUtil.update(options, 79);
+
+        expect(updatedOptions.version).toBe(79);
+        expect(updatedOptions.profiles.map(({options: {scanning}}) => scanning.scanOnDoubleClick)).toEqual([false, false]);
+        expect(getSearchPageWindowOptions(updatedOptions)).toStrictEqual(expectedWindows);
     });
 
     test('preserves valid non-default search page window preferences at the current version', async () => {

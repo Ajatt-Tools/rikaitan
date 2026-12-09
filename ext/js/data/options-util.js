@@ -590,6 +590,7 @@ export class OptionsUtil {
             this._updateVersion76,
             this._updateVersion77,
             this._updateVersion78,
+            this._updateVersion79,
         ];
         /* eslint-enable @typescript-eslint/unbound-method */
         if (typeof targetVersion === 'number' && targetVersion < result.length) {
@@ -1860,6 +1861,16 @@ export class OptionsUtil {
             profile.options.general.openSearchPageInNewWindow = true;
             profile.options.general.searchPageWindowType = 'normal';
             profile.options.general.searchPageWindowState = 'normal';
+        }
+    }
+
+    /**
+     * - Added scanning.scanOnDoubleClick as an opt-in gesture for existing profiles.
+     * @type {import('options-util').UpdateFunction}
+     */
+    async _updateVersion79(options) {
+        for (const profile of options.profiles) {
+            profile.options.scanning.scanOnDoubleClick = false;
         }
     }
 

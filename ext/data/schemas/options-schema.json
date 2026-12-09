@@ -508,6 +508,7 @@
                                     "inputs",
                                     "preventMiddleMouse",
                                     "preventBackForward",
+                                    "scanOnDoubleClick",
                                     "selectText",
                                     "alphanumeric",
                                     "autoHideResults",
@@ -767,6 +768,10 @@
                                                 "default": false
                                             }
                                         }
+                                    },
+                                    "scanOnDoubleClick": {
+                                        "type": "boolean",
+                                        "default": false
                                     },
                                     "selectText": {
                                         "type": "boolean",
