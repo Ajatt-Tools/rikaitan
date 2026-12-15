@@ -23,6 +23,12 @@
                 "description": "Assyrian Neo-Aramaic IPA dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/aii/en/wtr-aii-en-ipa.zip?download=true"
+            },
+            {
+                "name": "wtr-aii-ipa",
+                "description": "Assyrian Neo-Aramaic IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/aii/wtr-aii-ipa.zip?download=true"
             }
         ],
         "terms": [
@@ -86,6 +92,12 @@
                 "description": "Arabic IPA dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ar/en/wtr-ar-en-ipa.zip?download=true"
+            },
+            {
+                "name": "wtr-ar-ipa",
+                "description": "Arabic (MSA) IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/ar/wtr-ar-ipa.zip?download=true"
             }
         ],
         "terms": [
@@ -107,6 +119,12 @@
                 "description": "Arabic IPA dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ar/en/wtr-ar-en-ipa.zip?download=true"
+            },
+            {
+                "name": "wtr-arz-ipa",
+                "description": "Arabic (Egyptian) IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/arz/wtr-arz-ipa.zip?download=true"
             }
         ],
         "terms": [
@@ -115,6 +133,12 @@
                 "description": "Arabic to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ar/en/wtr-ar-en.zip?download=true"
+            },
+            {
+                "name": "wtr-arz-en",
+                "description": "Arabic (Egyptian) to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/arz/en/wtr-arz-en.zip?download=true"
             }
         ]
     },
@@ -150,7 +174,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-be-ipa",
+                "description": "Belarusian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/be/wtr-be-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-be-en",
@@ -164,7 +195,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-bg-ipa",
+                "description": "Bulgarian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/bg/wtr-bg-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-bg-en",
@@ -220,13 +258,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-cs-ipa",
+                "description": "Czech IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/cs/wtr-cs-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-cs-en",
                 "description": "Czech to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/cs/en/wtr-cs-en.zip?download=true"
+            },
+            {
+                "name": "wtr-cs-cs",
+                "description": "Monolingual Czech dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/cs/cs/wtr-cs-cs.zip?download=true"
+            },
+            {
+                "name": "wtr-cs-en-gloss",
+                "description": "Czech to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/cs/en/wtr-cs-en-gloss.zip?download=true"
             }
         ]
     },
@@ -234,7 +291,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-cy-ipa",
+                "description": "Welsh IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/cy/wtr-cy-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-cy-en",
@@ -248,7 +312,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-da-ipa",
+                "description": "Danish IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/da/wtr-da-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-da-en",
@@ -262,13 +333,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-de-ipa",
+                "description": "German IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/de/wtr-de-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-de-en",
                 "description": "German to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/de/en/wtr-de-en.zip?download=true"
+            },
+            {
+                "name": "wtr-de-de",
+                "description": "Monolingual German dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/de/de/wtr-de-de.zip?download=true"
+            },
+            {
+                "name": "wtr-de-en-gloss",
+                "description": "German to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/de/en/wtr-de-en-gloss.zip?download=true"
             }
         ]
     },
@@ -276,13 +366,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-el-ipa",
+                "description": "Greek IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/el/wtr-el-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-el-en",
                 "description": "Greek to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/el/en/wtr-el-en.zip?download=true"
+            },
+            {
+                "name": "wtr-el-el",
+                "description": "Monolingual Greek dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/el/el/wtr-el-el.zip?download=true"
+            },
+            {
+                "name": "wtr-el-en-gloss",
+                "description": "Greek to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/el/en/wtr-el-en-gloss.zip?download=true"
             }
         ]
     },
@@ -290,7 +399,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-en-ipa",
+                "description": "English IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/en/wtr-en-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-en-en",
@@ -318,7 +434,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-eo-ipa",
+                "description": "Esperanto IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/eo/wtr-eo-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-eo-en",
@@ -332,13 +455,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-es-ipa",
+                "description": "Spanish IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/es/wtr-es-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-es-en",
                 "description": "Spanish to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/es/en/wtr-es-en.zip?download=true"
+            },
+            {
+                "name": "wtr-es-es",
+                "description": "Monolingual Spanish dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/es/es/wtr-es-es.zip?download=true"
+            },
+            {
+                "name": "wtr-es-en-gloss",
+                "description": "Spanish to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/es/en/wtr-es-en-gloss.zip?download=true"
             }
         ]
     },
@@ -346,7 +488,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-et-ipa",
+                "description": "Estonian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/et/wtr-et-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-et-en",
@@ -360,7 +509,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-eu-ipa",
+                "description": "Basque IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/eu/wtr-eu-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-eu-en",
@@ -374,7 +530,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-fa-ipa",
+                "description": "Persian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/fa/wtr-fa-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-fa-en",
@@ -388,7 +551,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-fi-ipa",
+                "description": "Finnish IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/fi/wtr-fi-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-fi-en",
@@ -402,13 +572,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-fr-ipa",
+                "description": "French IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/fr/wtr-fr-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-fr-en",
                 "description": "French to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/fr/en/wtr-fr-en.zip?download=true"
+            },
+            {
+                "name": "wtr-fr-fr",
+                "description": "Monolingual French dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/fr/fr/wtr-fr-fr.zip?download=true"
+            },
+            {
+                "name": "wtr-fr-en-gloss",
+                "description": "French to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/fr/en/wtr-fr-en-gloss.zip?download=true"
             }
         ]
     },
@@ -416,7 +605,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-ga-ipa",
+                "description": "Irish IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/ga/wtr-ga-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-ga-en",
@@ -430,7 +626,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-gd-ipa",
+                "description": "Scottish Gaelic IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/gd/wtr-gd-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-gd-en",
@@ -472,7 +675,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-grc-ipa",
+                "description": "Ancient Greek IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/grc/wtr-grc-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-grc-en",
@@ -482,11 +692,39 @@
             }
         ]
     },
+    "gv": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [
+            {
+                "name": "wtr-gv-ipa",
+                "description": "Manx IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/gv/wtr-gv-ipa.zip?download=true"
+            }
+        ],
+        "terms": [
+            {
+                "name": "wtr-gv-en",
+                "description": "Manx to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/gv/en/wtr-gv-en.zip?download=true"
+            }
+        ]
+    },
     "haw": {
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-haw-ipa",
+                "description": "Hawaiian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/haw/wtr-haw-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "pukui-elbert-1986",
@@ -505,6 +743,12 @@
                 "description": "Hawaiian Place Names, published 2002",
                 "homepage": "https://github.com/bee-san/awesome-hawaiian-language",
                 "downloadUrl": "https://github.com/bee-san/awesome-hawaiian-language/releases/download/0.0.1/Hawaii-place-names-2002-rikaitan.zip"
+            },
+            {
+                "name": "wtr-haw-en",
+                "description": "Hawaiian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/haw/en/wtr-haw-en.zip?download=true"
             }
         ]
     },
@@ -512,7 +756,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-he-ipa",
+                "description": "Hebrew IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/he/wtr-he-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-he-en",
@@ -526,7 +777,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-hi-ipa",
+                "description": "Hindi IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/hi/wtr-hi-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-hi-en",
@@ -540,7 +798,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-hu-ipa",
+                "description": "Hungarian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/hu/wtr-hu-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-hu-en",
@@ -554,7 +819,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-hy-ipa",
+                "description": "Armenian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/hy/wtr-hy-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-hy-en",
@@ -568,13 +840,26 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-id-ipa",
+                "description": "Indonesian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/id/wtr-id-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-id-en",
                 "description": "Indonesian to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/id/en/wtr-id-en.zip?download=true"
+            },
+            {
+                "name": "wtr-id-id",
+                "description": "Monolingual Indonesian dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/id/id/wtr-id-id.zip?download=true"
             }
         ]
     },
@@ -610,13 +895,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-it-ipa",
+                "description": "Italian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/it/wtr-it-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-it-en",
                 "description": "Italian to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/it/en/wtr-it-en.zip?download=true"
+            },
+            {
+                "name": "wtr-it-it",
+                "description": "Monolingual Italian dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/it/it/wtr-it-it.zip?download=true"
+            },
+            {
+                "name": "wtr-it-en-gloss",
+                "description": "Italian to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/it/en/wtr-it-en-gloss.zip?download=true"
             }
         ]
     },
@@ -638,7 +942,14 @@
                 "downloadUrl": "https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/KANJIDIC_english.zip"
             }
         ],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-ja-ipa",
+                "description": "Japanese IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/ja/wtr-ja-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "JMdict (Jp->En)",
@@ -651,6 +962,24 @@
                 "description": "A dictionary of Japanese proper names.",
                 "homepage": "https://github.com/Ajatt-Tools/jmdict-rikaitan?tab=readme-ov-file#jmnedict-for-rikaitan",
                 "downloadUrl": "https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/JMnedict.zip"
+            },
+            {
+                "name": "wtr-ja-en",
+                "description": "Japanese to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ja/en/wtr-ja-en.zip?download=true"
+            },
+            {
+                "name": "wtr-ja-ja",
+                "description": "Monolingual Japanese dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ja/ja/wtr-ja-ja.zip?download=true"
+            },
+            {
+                "name": "wtr-ja-en-gloss",
+                "description": "Japanese to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ja/en/wtr-ja-en-gloss.zip?download=true"
             }
         ]
     },
@@ -658,7 +987,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-ka-ipa",
+                "description": "Georgian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/ka/wtr-ka-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-ka-en",
@@ -672,7 +1008,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-kk-ipa",
+                "description": "Kazakh IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/kk/wtr-kk-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-kk-en",
@@ -686,7 +1029,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-km-ipa",
+                "description": "Khmer IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/km/wtr-km-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-km-en",
@@ -700,7 +1050,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-kn-ipa",
+                "description": "Kannada IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/kn/wtr-kn-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-kn-en",
@@ -714,13 +1071,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-ko-ipa",
+                "description": "Korean IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/ko/wtr-ko-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-ko-en",
                 "description": "Korean to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ko/en/wtr-ko-en.zip?download=true"
+            },
+            {
+                "name": "wtr-ko-ko",
+                "description": "Monolingual Korean dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ko/ko/wtr-ko-ko.zip?download=true"
+            },
+            {
+                "name": "wtr-ko-en-gloss",
+                "description": "Korean to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ko/en/wtr-ko-en-gloss.zip?download=true"
             }
         ]
     },
@@ -738,11 +1114,39 @@
             }
         ]
     },
+    "kw": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [
+            {
+                "name": "wtr-kw-ipa",
+                "description": "Cornish IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/kw/wtr-kw-ipa.zip?download=true"
+            }
+        ],
+        "terms": [
+            {
+                "name": "wtr-kw-en",
+                "description": "Cornish to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/kw/en/wtr-kw-en.zip?download=true"
+            }
+        ]
+    },
     "la": {
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-la-ipa",
+                "description": "Latin IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/la/wtr-la-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-la-en",
@@ -756,7 +1160,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-lo-ipa",
+                "description": "Lao IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/lo/wtr-lo-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-lo-en",
@@ -784,7 +1195,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-lv-ipa",
+                "description": "Latvian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/lv/wtr-lv-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-lv-en",
@@ -826,7 +1244,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-mn-ipa",
+                "description": "Mongolian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/mn/wtr-mn-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-mn-en",
@@ -874,6 +1299,12 @@
                 "description": "Maltese IPA dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/mt/en/wtr-mt-en-ipa.zip?download=true"
+            },
+            {
+                "name": "wtr-mt-ipa",
+                "description": "Maltese IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/mt/wtr-mt-ipa.zip?download=true"
             }
         ],
         "terms": [
@@ -917,13 +1348,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-nl-ipa",
+                "description": "Dutch IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/nl/wtr-nl-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-nl-en",
                 "description": "Dutch to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/nl/en/wtr-nl-en.zip?download=true"
+            },
+            {
+                "name": "wtr-nl-nl",
+                "description": "Monolingual Dutch dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/nl/nl/wtr-nl-nl.zip?download=true"
+            },
+            {
+                "name": "wtr-nl-en-gloss",
+                "description": "Dutch to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/nl/en/wtr-nl-en-gloss.zip?download=true"
             }
         ]
     },
@@ -945,7 +1395,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-no-ipa",
+                "description": "Norwegian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/no/wtr-no-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-nb-en",
@@ -958,6 +1415,12 @@
                 "description": "Norwegian Nynorsk to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/nn/en/wtr-nn-en.zip?download=true"
+            },
+            {
+                "name": "wtr-no-en",
+                "description": "Norwegian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/no/en/wtr-no-en.zip?download=true"
             }
         ]
     },
@@ -1035,13 +1498,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-pl-ipa",
+                "description": "Polish IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/pl/wtr-pl-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-pl-en",
                 "description": "Polish to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/pl/en/wtr-pl-en.zip?download=true"
+            },
+            {
+                "name": "wtr-pl-pl",
+                "description": "Monolingual Polish dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/pl/pl/wtr-pl-pl.zip?download=true"
+            },
+            {
+                "name": "wtr-pl-en-gloss",
+                "description": "Polish to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/pl/en/wtr-pl-en-gloss.zip?download=true"
             }
         ]
     },
@@ -1049,13 +1531,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-pt-ipa",
+                "description": "Portuguese IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/pt/wtr-pt-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-pt-en",
                 "description": "Portuguese to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/pt/en/wtr-pt-en.zip?download=true"
+            },
+            {
+                "name": "wtr-pt-pt",
+                "description": "Monolingual Portuguese dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/pt/pt/wtr-pt-pt.zip?download=true"
+            },
+            {
+                "name": "wtr-pt-en-gloss",
+                "description": "Portuguese to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/pt/en/wtr-pt-en-gloss.zip?download=true"
             }
         ]
     },
@@ -1063,7 +1564,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-ro-ipa",
+                "description": "Romanian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/ro/wtr-ro-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-ro-en",
@@ -1077,7 +1585,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-ru-ipa",
+                "description": "Russian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/ru/wtr-ru-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-ru-en",
@@ -1090,6 +1605,18 @@
                 "description": "OpenRussian is a user-contributed, libre Russian dictionary including the accents, examples, audio, related words and synonyms.",
                 "homepage": "https://github.com/ImenaOphelia/openrussian-to-rikaitan",
                 "downloadUrl": "https://github.com/ImenaOphelia/openrussian-to-rikaitan/releases/latest/download/opr-ru-en.zip"
+            },
+            {
+                "name": "wtr-ru-ru",
+                "description": "Monolingual Russian dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ru/ru/wtr-ru-ru.zip?download=true"
+            },
+            {
+                "name": "wtr-ru-en-gloss",
+                "description": "Russian to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ru/en/wtr-ru-en-gloss.zip?download=true"
             }
         ]
     },
@@ -1125,7 +1652,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-sga-ipa",
+                "description": "Old Irish IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/sga/wtr-sga-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-sga-en",
@@ -1139,7 +1673,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-sh-ipa",
+                "description": "Serbo-Croatian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/sh/wtr-sh-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-sh-en",
@@ -1181,7 +1722,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-sq-ipa",
+                "description": "Albanian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/sq/wtr-sq-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-sq-en",
@@ -1195,7 +1743,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-sv-ipa",
+                "description": "Swedish IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/sv/wtr-sv-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-sv-en",
@@ -1251,13 +1806,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-th-ipa",
+                "description": "Thai IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/th/wtr-th-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-th-en",
                 "description": "Thai to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/th/en/wtr-th-en.zip?download=true"
+            },
+            {
+                "name": "wtr-th-th",
+                "description": "Monolingual Thai dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/th/th/wtr-th-th.zip?download=true"
+            },
+            {
+                "name": "wtr-th-en-gloss",
+                "description": "Thai to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/th/en/wtr-th-en-gloss.zip?download=true"
             }
         ]
     },
@@ -1265,7 +1839,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-tl-ipa",
+                "description": "Tagalog IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/tl/wtr-tl-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-tl-en",
@@ -1279,7 +1860,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-tok-ipa",
+                "description": "Toki Pona IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/tok/wtr-tok-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "toki-pona-to-chinese",
@@ -1377,13 +1965,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-tr-ipa",
+                "description": "Turkish IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/tr/wtr-tr-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-tr-en",
                 "description": "Turkish to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/tr/en/wtr-tr-en.zip?download=true"
+            },
+            {
+                "name": "wtr-tr-tr",
+                "description": "Monolingual Turkish dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/tr/tr/wtr-tr-tr.zip?download=true"
+            },
+            {
+                "name": "wtr-tr-en-gloss",
+                "description": "Turkish to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/tr/en/wtr-tr-en-gloss.zip?download=true"
             }
         ]
     },
@@ -1391,7 +1998,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-uk-ipa",
+                "description": "Ukrainian IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/uk/wtr-uk-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-uk-en",
@@ -1419,13 +2033,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-vi-ipa",
+                "description": "Vietnamese IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/vi/wtr-vi-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-vi-en",
                 "description": "Vietnamese to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/vi/en/wtr-vi-en.zip?download=true"
+            },
+            {
+                "name": "wtr-vi-vi",
+                "description": "Monolingual Vietnamese dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/vi/vi/wtr-vi-vi.zip?download=true"
+            },
+            {
+                "name": "wtr-vi-en-gloss",
+                "description": "Vietnamese to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/vi/en/wtr-vi-en-gloss.zip?download=true"
             }
         ]
     },
@@ -1447,7 +2080,14 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-yi-ipa",
+                "description": "Yiddish IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/yi/wtr-yi-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-yi-en",
@@ -1475,7 +2115,14 @@
                 "downloadUrl": "https://github.com/Ajatt-Tools/wordshk-rikaitan/releases/download/2025-07-09/Words.hk.Honzi.2025-07-08.zip"
             }
         ],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-yue-ipa",
+                "description": "Cantonese IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/yue/wtr-yue-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "Words.hk 粵典",
@@ -1500,6 +2147,12 @@
                 "description": "CantoDict was a Cantonese-English dictionary created and maintained by Adam Sheik and public contributors.",
                 "homepage": "https://github.com/Ajatt-Tools/rikaitan-dictionaries?tab=readme-ov-file#cantodict",
                 "downloadUrl": "https://github.com/Ajatt-Tools/yomichan-dictionaries/raw/master/dl/%5BCantonese%5D%20Cantodict.zip"
+            },
+            {
+                "name": "wtr-yue-en",
+                "description": "Cantonese to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/yue/en/wtr-yue-en.zip?download=true"
             }
         ]
     },
@@ -1507,13 +2160,32 @@
         "frequency": [],
         "grammar": [],
         "kanji": [],
-        "pronunciation": [],
+        "pronunciation": [
+            {
+                "name": "wtr-zh-ipa",
+                "description": "Chinese IPA dictionary combining pronunciations from multiple Wiktionary editions.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/all/zh/wtr-zh-ipa.zip?download=true"
+            }
+        ],
         "terms": [
             {
                 "name": "wtr-zh-en",
                 "description": "Chinese to English dictionary created from Wiktionary data.",
                 "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
                 "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/zh/en/wtr-zh-en.zip?download=true"
+            },
+            {
+                "name": "wtr-zh-zh",
+                "description": "Monolingual Chinese dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/zh/zh/wtr-zh-zh.zip?download=true"
+            },
+            {
+                "name": "wtr-zh-en-gloss",
+                "description": "Chinese to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/zh/en/wtr-zh-en-gloss.zip?download=true"
             }
         ]
     }
