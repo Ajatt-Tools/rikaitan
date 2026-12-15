@@ -16,8 +16,8 @@ The following shortcuts are available on search results:
 | <kbd>Alt</kbd> + <kbd>PgDn</kbd> | Page down through results.              |
 | <kbd>Alt</kbd> + <kbd>End</kbd>  | Go to last result.                      |
 | <kbd>Alt</kbd> + <kbd>Home</kbd> | Go to first result.                     |
-| <kbd>Alt</kbd> + <kbd>Up</kbd>   | Go to previous result.                  |
-| <kbd>Alt</kbd> + <kbd>Down</kbd> | Go to next result.                      |
+| <kbd>Shift</kbd> + <kbd>K</kbd>  | Go to previous result.                  |
+| <kbd>Shift</kbd> + <kbd>J</kbd>  | Go to next result.                      |
 | <kbd>Alt</kbd> + <kbd>B</kbd>    | Go to back to source term.              |
 | <kbd>Alt</kbd> + <kbd>E</kbd>    | Add current term as expression to Anki. |
 | <kbd>Alt</kbd> + <kbd>R</kbd>    | Add current term as reading to Anki.    |
