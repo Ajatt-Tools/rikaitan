@@ -6,10 +6,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-afb-en",
+                "name": "wtr-afb-en",
                 "description": "Gulf Arabic to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-afb-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/afb/en/wtr-afb-en.zip?download=true"
             }
         ]
     },
@@ -19,18 +19,32 @@
         "kanji": [],
         "pronunciation": [
             {
-                "name": "kty-aii-en-ipa",
+                "name": "wtr-aii-en-ipa",
                 "description": "Assyrian Neo-Aramaic IPA dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-aii-en-ipa.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/aii/en/wtr-aii-en-ipa.zip?download=true"
             }
         ],
         "terms": [
             {
-                "name": "kty-aii-en",
+                "name": "wtr-aii-en",
                 "description": "Assyrian Neo-Aramaic to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-aii-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/aii/en/wtr-aii-en.zip?download=true"
+            }
+        ]
+    },
+    "ajp": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ajp-en",
+                "description": "South Levantine Arabic to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ajp/en/wtr-ajp-en.zip?download=true"
             }
         ]
     },
@@ -41,10 +55,24 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-ang-en",
+                "name": "wtr-ang-en",
                 "description": "Old English to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-ang-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ang/en/wtr-ang-en.zip?download=true"
+            }
+        ]
+    },
+    "apc": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-apc-en",
+                "description": "North Levantine Arabic to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/apc/en/wtr-apc-en.zip?download=true"
             }
         ]
     },
@@ -54,18 +82,18 @@
         "kanji": [],
         "pronunciation": [
             {
-                "name": "kty-ar-en-ipa",
+                "name": "wtr-ar-en-ipa",
                 "description": "Arabic IPA dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-ar-en-ipa.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ar/en/wtr-ar-en-ipa.zip?download=true"
             }
         ],
         "terms": [
             {
-                "name": "kty-ar-en",
+                "name": "wtr-ar-en",
                 "description": "Arabic to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-ar-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ar/en/wtr-ar-en.zip?download=true"
             }
         ]
     },
@@ -75,18 +103,116 @@
         "kanji": [],
         "pronunciation": [
             {
-                "name": "kty-ar-en-ipa",
+                "name": "wtr-ar-en-ipa",
                 "description": "Arabic IPA dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-ar-en-ipa.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ar/en/wtr-ar-en-ipa.zip?download=true"
             }
         ],
         "terms": [
             {
-                "name": "kty-ar-en",
+                "name": "wtr-ar-en",
                 "description": "Arabic to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-ar-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ar/en/wtr-ar-en.zip?download=true"
+            }
+        ]
+    },
+    "ast": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ast-en",
+                "description": "Asturian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ast/en/wtr-ast-en.zip?download=true"
+            }
+        ]
+    },
+    "az": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-az-en",
+                "description": "Azerbaijani to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/az/en/wtr-az-en.zip?download=true"
+            }
+        ]
+    },
+    "be": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-be-en",
+                "description": "Belarusian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/be/en/wtr-be-en.zip?download=true"
+            }
+        ]
+    },
+    "bg": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-bg-en",
+                "description": "Bulgarian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/bg/en/wtr-bg-en.zip?download=true"
+            }
+        ]
+    },
+    "bn": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-bn-en",
+                "description": "Bengali to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/bn/en/wtr-bn-en.zip?download=true"
+            }
+        ]
+    },
+    "ca": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ca-en",
+                "description": "Catalan to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ca/en/wtr-ca-en.zip?download=true"
+            }
+        ]
+    },
+    "ceb": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ceb-en",
+                "description": "Cebuano to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ceb/en/wtr-ceb-en.zip?download=true"
             }
         ]
     },
@@ -97,10 +223,38 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-cs-en",
+                "name": "wtr-cs-en",
                 "description": "Czech to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-cs-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/cs/en/wtr-cs-en.zip?download=true"
+            }
+        ]
+    },
+    "cy": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-cy-en",
+                "description": "Welsh to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/cy/en/wtr-cy-en.zip?download=true"
+            }
+        ]
+    },
+    "da": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-da-en",
+                "description": "Danish to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/da/en/wtr-da-en.zip?download=true"
             }
         ]
     },
@@ -111,10 +265,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-de-en",
+                "name": "wtr-de-en",
                 "description": "German to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-de-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/de/en/wtr-de-en.zip?download=true"
             }
         ]
     },
@@ -125,10 +279,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-el-en",
+                "name": "wtr-el-en",
                 "description": "Greek to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-el-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/el/en/wtr-el-en.zip?download=true"
             }
         ]
     },
@@ -139,10 +293,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-en-en",
+                "name": "wtr-en-en",
                 "description": "English to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-en-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/en/en/wtr-en-en.zip?download=true"
             }
         ]
     },
@@ -153,10 +307,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-enm-en",
+                "name": "wtr-enm-en",
                 "description": "Middle English to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-enm-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/enm/en/wtr-enm-en.zip?download=true"
             }
         ]
     },
@@ -167,10 +321,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-eo-en",
+                "name": "wtr-eo-en",
                 "description": "Esperanto to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-eo-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/eo/en/wtr-eo-en.zip?download=true"
             }
         ]
     },
@@ -181,10 +335,38 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-es-en",
+                "name": "wtr-es-en",
                 "description": "Spanish to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-es-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/es/en/wtr-es-en.zip?download=true"
+            }
+        ]
+    },
+    "et": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-et-en",
+                "description": "Estonian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/et/en/wtr-et-en.zip?download=true"
+            }
+        ]
+    },
+    "eu": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-eu-en",
+                "description": "Basque to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/eu/en/wtr-eu-en.zip?download=true"
             }
         ]
     },
@@ -195,10 +377,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-fa-en",
+                "name": "wtr-fa-en",
                 "description": "Persian  to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-fa-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/fa/en/wtr-fa-en.zip?download=true"
             }
         ]
     },
@@ -209,10 +391,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-fi-en",
+                "name": "wtr-fi-en",
                 "description": "Finnish to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-fi-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/fi/en/wtr-fi-en.zip?download=true"
             }
         ]
     },
@@ -223,10 +405,66 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-fr-en",
+                "name": "wtr-fr-en",
                 "description": "French to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-fr-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/fr/en/wtr-fr-en.zip?download=true"
+            }
+        ]
+    },
+    "ga": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ga-en",
+                "description": "Irish to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ga/en/wtr-ga-en.zip?download=true"
+            }
+        ]
+    },
+    "gd": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-gd-en",
+                "description": "Scottish Gaelic to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/gd/en/wtr-gd-en.zip?download=true"
+            }
+        ]
+    },
+    "gl": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-gl-en",
+                "description": "Galician to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/gl/en/wtr-gl-en.zip?download=true"
+            }
+        ]
+    },
+    "got": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-got-en",
+                "description": "Gothic to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/got/en/wtr-got-en.zip?download=true"
             }
         ]
     },
@@ -237,10 +475,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-grc-en",
+                "name": "wtr-grc-en",
                 "description": "Ancient Greek to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-grc-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/grc/en/wtr-grc-en.zip?download=true"
             }
         ]
     },
@@ -277,10 +515,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-he-en",
+                "name": "wtr-he-en",
                 "description": "Hebrew to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-he-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/he/en/wtr-he-en.zip?download=true"
             }
         ]
     },
@@ -291,10 +529,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-hi-en",
+                "name": "wtr-hi-en",
                 "description": "Hindi to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-hi-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/hi/en/wtr-hi-en.zip?download=true"
             }
         ]
     },
@@ -305,10 +543,24 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-hu-en",
+                "name": "wtr-hu-en",
                 "description": "Hungarian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-hu-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/hu/en/wtr-hu-en.zip?download=true"
+            }
+        ]
+    },
+    "hy": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-hy-en",
+                "description": "Armenian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/hy/en/wtr-hy-en.zip?download=true"
             }
         ]
     },
@@ -319,10 +571,38 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-id-en",
+                "name": "wtr-id-en",
                 "description": "Indonesian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-id-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/id/en/wtr-id-en.zip?download=true"
+            }
+        ]
+    },
+    "io": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-io-en",
+                "description": "Ido to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/io/en/wtr-io-en.zip?download=true"
+            }
+        ]
+    },
+    "is": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-is-en",
+                "description": "Icelandic to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/is/en/wtr-is-en.zip?download=true"
             }
         ]
     },
@@ -333,10 +613,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-it-en",
+                "name": "wtr-it-en",
                 "description": "Italian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-it-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/it/en/wtr-it-en.zip?download=true"
             }
         ]
     },
@@ -374,6 +654,34 @@
             }
         ]
     },
+    "ka": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ka-en",
+                "description": "Georgian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ka/en/wtr-ka-en.zip?download=true"
+            }
+        ]
+    },
+    "kk": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-kk-en",
+                "description": "Kazakh to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/kk/en/wtr-kk-en.zip?download=true"
+            }
+        ]
+    },
     "km": {
         "frequency": [],
         "grammar": [],
@@ -381,10 +689,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-km-en",
+                "name": "wtr-km-en",
                 "description": "Khmer to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-km-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/km/en/wtr-km-en.zip?download=true"
             }
         ]
     },
@@ -395,10 +703,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-kn-en",
+                "name": "wtr-kn-en",
                 "description": "Kannada to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-kn-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/kn/en/wtr-kn-en.zip?download=true"
             }
         ]
     },
@@ -409,10 +717,24 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-ko-en",
+                "name": "wtr-ko-en",
                 "description": "Korean to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-ko-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ko/en/wtr-ko-en.zip?download=true"
+            }
+        ]
+    },
+    "ku": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ku-en-gloss",
+                "description": "Kurdish to English glossary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ku/en/wtr-ku-en-gloss.zip?download=true"
             }
         ]
     },
@@ -423,10 +745,38 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-la-en",
+                "name": "wtr-la-en",
                 "description": "Latin to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-la-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/la/en/wtr-la-en.zip?download=true"
+            }
+        ]
+    },
+    "lo": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-lo-en",
+                "description": "Lao to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/lo/en/wtr-lo-en.zip?download=true"
+            }
+        ]
+    },
+    "lt": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-lt-en",
+                "description": "Lithuanian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/lt/en/wtr-lt-en.zip?download=true"
             }
         ]
     },
@@ -437,10 +787,38 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-lv-en",
+                "name": "wtr-lv-en",
                 "description": "Latvian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-lv-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/lv/en/wtr-lv-en.zip?download=true"
+            }
+        ]
+    },
+    "mk": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-mk-en",
+                "description": "Macedonian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/mk/en/wtr-mk-en.zip?download=true"
+            }
+        ]
+    },
+    "ml": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ml-en",
+                "description": "Malayalam to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ml/en/wtr-ml-en.zip?download=true"
             }
         ]
     },
@@ -451,10 +829,38 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-mn-en",
+                "name": "wtr-mn-en",
                 "description": "Mongolian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-mn-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/mn/en/wtr-mn-en.zip?download=true"
+            }
+        ]
+    },
+    "mr": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-mr-en",
+                "description": "Marathi to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/mr/en/wtr-mr-en.zip?download=true"
+            }
+        ]
+    },
+    "ms": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ms-en",
+                "description": "Malay to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ms/en/wtr-ms-en.zip?download=true"
             }
         ]
     },
@@ -464,18 +870,46 @@
         "kanji": [],
         "pronunciation": [
             {
-                "name": "kty-mt-en-ipa",
+                "name": "wtr-mt-en-ipa",
                 "description": "Maltese IPA dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-mt-en-ipa.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/mt/en/wtr-mt-en-ipa.zip?download=true"
             }
         ],
         "terms": [
             {
-                "name": "kty-mt-en",
+                "name": "wtr-mt-en",
                 "description": "Maltese to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-mt-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/mt/en/wtr-mt-en.zip?download=true"
+            }
+        ]
+    },
+    "my": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-my-en",
+                "description": "Burmese to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/my/en/wtr-my-en.zip?download=true"
+            }
+        ]
+    },
+    "nb": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-nb-en",
+                "description": "Norwegian Bokmål to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/nb/en/wtr-nb-en.zip?download=true"
             }
         ]
     },
@@ -486,10 +920,24 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-nl-en",
+                "name": "wtr-nl-en",
                 "description": "Dutch to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-nl-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/nl/en/wtr-nl-en.zip?download=true"
+            }
+        ]
+    },
+    "nn": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-nn-en",
+                "description": "Norwegian Nynorsk to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/nn/en/wtr-nn-en.zip?download=true"
             }
         ]
     },
@@ -500,16 +948,86 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-nb-en",
+                "name": "wtr-nb-en",
                 "description": "Norwegian Bokmål to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-nb-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/nb/en/wtr-nb-en.zip?download=true"
             },
             {
-                "name": "kty-nn-en",
+                "name": "wtr-nn-en",
                 "description": "Norwegian Nynorsk to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-nn-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/nn/en/wtr-nn-en.zip?download=true"
+            }
+        ]
+    },
+    "non": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-non-en",
+                "description": "Old Norse to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/non/en/wtr-non-en.zip?download=true"
+            }
+        ]
+    },
+    "nv": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-nv-en",
+                "description": "Navajo to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/nv/en/wtr-nv-en.zip?download=true"
+            }
+        ]
+    },
+    "ota": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ota-en",
+                "description": "Ottoman Turkish to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ota/en/wtr-ota-en.zip?download=true"
+            }
+        ]
+    },
+    "pa": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-pa-en",
+                "description": "Punjabi to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/pa/en/wtr-pa-en.zip?download=true"
+            }
+        ]
+    },
+    "pi": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-pi-en",
+                "description": "Pali to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/pi/en/wtr-pi-en.zip?download=true"
             }
         ]
     },
@@ -520,10 +1038,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-pl-en",
+                "name": "wtr-pl-en",
                 "description": "Polish to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-pl-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/pl/en/wtr-pl-en.zip?download=true"
             }
         ]
     },
@@ -534,10 +1052,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-pt-en",
+                "name": "wtr-pt-en",
                 "description": "Portuguese to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-pt-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/pt/en/wtr-pt-en.zip?download=true"
             }
         ]
     },
@@ -548,10 +1066,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-ro-en",
+                "name": "wtr-ro-en",
                 "description": "Romanian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-ro-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ro/en/wtr-ro-en.zip?download=true"
             }
         ]
     },
@@ -562,16 +1080,30 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-ru-en",
+                "name": "wtr-ru-en",
                 "description": "Russian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-ru-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ru/en/wtr-ru-en.zip?download=true"
             },
             {
                 "name": "opr-ru-en",
                 "description": "OpenRussian is a user-contributed, libre Russian dictionary including the accents, examples, audio, related words and synonyms.",
                 "homepage": "https://github.com/ImenaOphelia/openrussian-to-rikaitan",
                 "downloadUrl": "https://github.com/ImenaOphelia/openrussian-to-rikaitan/releases/latest/download/opr-ru-en.zip"
+            }
+        ]
+    },
+    "sa": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-sa-en",
+                "description": "Sanskrit to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/sa/en/wtr-sa-en.zip?download=true"
             }
         ]
     },
@@ -582,10 +1114,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-scn-en",
+                "name": "wtr-scn-en",
                 "description": "Sicillian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-scn-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/scn/en/wtr-scn-en.zip?download=true"
             }
         ]
     },
@@ -596,10 +1128,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-sga-en",
+                "name": "wtr-sga-en",
                 "description": "Old Irish to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-sga-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/sga/en/wtr-sga-en.zip?download=true"
             }
         ]
     },
@@ -610,10 +1142,38 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-sh-en",
+                "name": "wtr-sh-en",
                 "description": "Serbo-Croatian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-sh-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/sh/en/wtr-sh-en.zip?download=true"
+            }
+        ]
+    },
+    "sk": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-sk-en",
+                "description": "Slovak to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/sk/en/wtr-sk-en.zip?download=true"
+            }
+        ]
+    },
+    "sl": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-sl-en",
+                "description": "Slovene to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/sl/en/wtr-sl-en.zip?download=true"
             }
         ]
     },
@@ -624,10 +1184,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-sq-en",
+                "name": "wtr-sq-en",
                 "description": "Albanian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-sq-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/sq/en/wtr-sq-en.zip?download=true"
             }
         ]
     },
@@ -638,10 +1198,52 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-sv-en",
+                "name": "wtr-sv-en",
                 "description": "Swedish to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-sv-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/sv/en/wtr-sv-en.zip?download=true"
+            }
+        ]
+    },
+    "sw": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-sw-en",
+                "description": "Swahili to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/sw/en/wtr-sw-en.zip?download=true"
+            }
+        ]
+    },
+    "ta": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ta-en",
+                "description": "Tamil to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ta/en/wtr-ta-en.zip?download=true"
+            }
+        ]
+    },
+    "te": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-te-en",
+                "description": "Telugu to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/te/en/wtr-te-en.zip?download=true"
             }
         ]
     },
@@ -652,10 +1254,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-th-en",
+                "name": "wtr-th-en",
                 "description": "Thai to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-th-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/th/en/wtr-th-en.zip?download=true"
             }
         ]
     },
@@ -666,10 +1268,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-tl-en",
+                "name": "wtr-tl-en",
                 "description": "Tagalog to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-tl-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/tl/en/wtr-tl-en.zip?download=true"
             }
         ]
     },
@@ -778,10 +1380,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-tr-en",
+                "name": "wtr-tr-en",
                 "description": "Turkish to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-tr-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/tr/en/wtr-tr-en.zip?download=true"
             }
         ]
     },
@@ -792,10 +1394,24 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-uk-en",
+                "name": "wtr-uk-en",
                 "description": "Ukranian to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-uk-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/uk/en/wtr-uk-en.zip?download=true"
+            }
+        ]
+    },
+    "ur": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-ur-en",
+                "description": "Urdu to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/ur/en/wtr-ur-en.zip?download=true"
             }
         ]
     },
@@ -806,10 +1422,38 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-vi-en",
+                "name": "wtr-vi-en",
                 "description": "Vietnamese to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-vi-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/vi/en/wtr-vi-en.zip?download=true"
+            }
+        ]
+    },
+    "xcl": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-xcl-en",
+                "description": "Old Armenian to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/xcl/en/wtr-xcl-en.zip?download=true"
+            }
+        ]
+    },
+    "yi": {
+        "frequency": [],
+        "grammar": [],
+        "kanji": [],
+        "pronunciation": [],
+        "terms": [
+            {
+                "name": "wtr-yi-en",
+                "description": "Yiddish to English dictionary created from Wiktionary data.",
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/yi/en/wtr-yi-en.zip?download=true"
             }
         ]
     },
@@ -866,10 +1510,10 @@
         "pronunciation": [],
         "terms": [
             {
-                "name": "kty-zh-en",
+                "name": "wtr-zh-en",
                 "description": "Chinese to English dictionary created from Wiktionary data.",
-                "homepage": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md",
-                "downloadUrl": "https://github.com/Ajatt-Tools/kaikki-to-rikaitan/releases/download/v25.10.12_en/kty-zh-en.zip"
+                "homepage": "https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/",
+                "downloadUrl": "https://huggingface.co/datasets/tatsumoto/wtr-release/resolve/main/latest/dict/zh/en/wtr-zh-en.zip?download=true"
             }
         ]
     }
