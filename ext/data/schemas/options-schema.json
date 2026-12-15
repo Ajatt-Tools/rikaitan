@@ -192,12 +192,12 @@
                                     "popupWidth": {
                                         "type": "number",
                                         "minimum": 0,
-                                        "default": 400
+                                        "default": 480
                                     },
                                     "popupHeight": {
                                         "type": "number",
                                         "minimum": 0,
-                                        "default": 250
+                                        "default": 480
                                     },
                                     "popupHorizontalOffset": {
                                         "type": "number",
@@ -231,7 +231,7 @@
                                     },
                                     "popupScaleRelativeToPageZoom": {
                                         "type": "boolean",
-                                        "default": false
+                                        "default": true
                                     },
                                     "popupScaleRelativeToVisualViewport": {
                                         "type": "boolean",
@@ -247,7 +247,7 @@
                                     },
                                     "compactTags": {
                                         "type": "boolean",
-                                        "default": false
+                                        "default": true
                                     },
                                     "averageFrequency": {
                                         "type": "boolean",
@@ -347,7 +347,7 @@
                                     },
                                     "stickySearchHeader": {
                                         "type": "boolean",
-                                        "default": false
+                                        "default": true
                                     },
                                     "openSearchPageInNewWindow": {
                                         "type": "boolean",
@@ -393,12 +393,12 @@
                                     "width": {
                                         "type": "integer",
                                         "minimum": 0,
-                                        "default": 400
+                                        "default": 480
                                     },
                                     "height": {
                                         "type": "integer",
                                         "minimum": 0,
-                                        "default": 250
+                                        "default": 480
                                     },
                                     "left": {
                                         "type": "integer",
@@ -419,7 +419,7 @@
                                     "windowType": {
                                         "type": "string",
                                         "enum": ["normal", "popup"],
-                                        "default": "popup"
+                                        "default": "normal"
                                     },
                                     "windowState": {
                                         "type": "string",
@@ -441,7 +441,7 @@
                                 "properties": {
                                     "enabled": {
                                         "type": "boolean",
-                                        "default": true
+                                        "default": false
                                     },
                                     "volume": {
                                         "type": "number",
@@ -802,12 +802,12 @@
                                     },
                                     "deepDomScan": {
                                         "type": "boolean",
-                                        "default": false
+                                        "default": true
                                     },
                                     "popupNestingMaxDepth": {
                                         "type": "integer",
                                         "minimum": 0,
-                                        "default": 10
+                                        "default": 20
                                     },
                                     "enablePopupSearch": {
                                         "type": "boolean",
@@ -815,7 +815,7 @@
                                     },
                                     "enableOnPopupExpressions": {
                                         "type": "boolean",
-                                        "default": false
+                                        "default": true
                                     },
                                     "enableOnSearchPage": {
                                         "type": "boolean",
@@ -1001,7 +1001,7 @@
                                     },
                                     "termSpacing": {
                                         "type": "boolean",
-                                        "default": true
+                                        "default": false
                                     },
                                     "readingMode": {
                                         "type": "string",
@@ -1035,7 +1035,7 @@
                                 "properties": {
                                     "enable": {
                                         "type": "boolean",
-                                        "default": false
+                                        "default": true
                                     },
                                     "server": {
                                         "type": "string",
@@ -1129,8 +1129,65 @@
                                                 "name": "Expression",
                                                 "icon": "big-circle",
                                                 "deck": "",
-                                                "model": "",
-                                                "fields": {},
+                                                "model": "Japanese sentences",
+                                                "fields": {
+                                                    "SentKanji": {
+                                                        "value": "{cloze-prefix}<b>{cloze-body}</b>{cloze-suffix}",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "SentFurigana": {
+                                                        "value": "",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "SentEng": {
+                                                        "value": "",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "SentAudio": {
+                                                        "value": "",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "VocabKanji": {
+                                                        "value": "{expression}",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "VocabFurigana": {
+                                                        "value": "{furigana-plain}",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "VocabPitchPattern": {
+                                                        "value": "{pitch-accents}",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "VocabPitchNum": {
+                                                        "value": "{pitch-accent-positions}",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "VocabDef": {
+                                                        "value": "{glossary-brief}",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "VocabAudio": {
+                                                        "value": "{audio}",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "Image": {
+                                                        "value": "",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "Notes": {
+                                                        "value": "{dictionary}",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "MakeProductionCard": {
+                                                        "value": "",
+                                                        "overwriteMode": "coalesce"
+                                                    },
+                                                    "Focus": {
+                                                        "value": "",
+                                                        "overwriteMode": "coalesce"
+                                                    }
+                                                },
                                                 "type": "term"
                                             },
                                             {
@@ -1162,7 +1219,7 @@
                                     },
                                     "checkForDuplicates": {
                                         "type": "boolean",
-                                        "default": true
+                                        "default": false
                                     },
                                     "duplicateBehavior": {
                                         "type": "string",
@@ -1224,7 +1281,7 @@
                                     "scanExtent": {
                                         "type": "integer",
                                         "minimum": 0,
-                                        "default": 200
+                                        "default": 300
                                     },
                                     "terminationCharacterMode": {
                                         "type": "string",
@@ -1351,8 +1408,8 @@
                                             {"action": "nextEntry",         "argument": "3", "key": "PageDown",  "modifiers": ["alt"],  "scopes": ["popup", "search"], "enabled": true},
                                             {"action": "lastEntry",         "argument": "",  "key": "End",       "modifiers": ["alt"],  "scopes": ["popup", "search"], "enabled": true},
                                             {"action": "firstEntry",        "argument": "",  "key": "Home",      "modifiers": ["alt"],  "scopes": ["popup", "search"], "enabled": true},
-                                            {"action": "previousEntry",     "argument": "1", "key": "ArrowUp",   "modifiers": ["alt"],  "scopes": ["popup", "search"], "enabled": true},
-                                            {"action": "nextEntry",         "argument": "1", "key": "ArrowDown", "modifiers": ["alt"],  "scopes": ["popup", "search"], "enabled": true},
+                                            {"action": "previousEntry",     "argument": "1", "key": "KeyK",      "modifiers": ["shift"], "scopes": ["popup", "search"], "enabled": true},
+                                            {"action": "nextEntry",         "argument": "1", "key": "KeyJ",      "modifiers": ["shift"], "scopes": ["popup", "search"], "enabled": true},
                                             {"action": "historyBackward",   "argument": "",  "key": "KeyB",      "modifiers": ["alt"],  "scopes": ["popup", "search"], "enabled": true},
                                             {"action": "historyForward",    "argument": "",  "key": "KeyF",      "modifiers": ["alt"],  "scopes": ["popup", "search"], "enabled": true},
                                             {"action": "profilePrevious",   "argument": "",  "key": "Minus",     "modifiers": ["alt"],  "scopes": ["popup", "search", "web"], "enabled": true},
