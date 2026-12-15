@@ -113,13 +113,20 @@ can be used to allow installing extensions directly from Chrome Web Store.
 
     <img src="resources/images/search-popup-terms.png" width="300" alt="popup with search terms">
 
-4.  Click on the <img src="ext/images/play-audio.svg" width="16" height="16" alt="loudspeaker icon"> _speaker_ button to hear the term pronounced by a native speaker. If an audio sample is not available, you will hear a short click instead. For more options, see [Audio Configuration](./docs/audio.md).
+    In the popup or search page, press **Shift + J** for the next entry or **Shift + K** for the previous one.
+
+4.  To hear pronunciation, enable audio playback in Settings, then click the <img src="ext/images/play-audio.svg" width="16" height="16" alt="loudspeaker icon"> _speaker_ button. If an audio sample is not available, you will hear a short click instead. For more options, see [Audio Configuration](./docs/audio.md).
 
 5.  Click on individual kanji in the term definition results to view additional information about those characters, including stroke order diagrams, readings, meanings, and other useful data.
 
     <img src="resources/images/search-popup-kanji.png" width="300" alt="popup with kanji details">
 
-To further enhance your Rikaitan experience, it's worth [integrating with Anki](./docs/anki-integration.md), a spaced-repetition flashcard program to help solidify the words you encounter.
+New profiles start with Anki integration enabled.
+Anki is a spaced-repetition flashcard program that helps remember words you encounter.
+**Expression** uses the **[Japanese sentences](https://ajatt.top/blog/setting-up-anki.html#import-an-example-mining-deck)** note type.
+Select your deck and check the field mappings in Anki settings.
+**Reading** and **Kanji** start with empty decks, note types, and fields for you to configure.
+See the [Anki integration guide](./docs/anki-integration.md) for setup.
 
 ## Contributing
 
