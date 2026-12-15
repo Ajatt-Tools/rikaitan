@@ -767,6 +767,48 @@ describe('OptionsUtil', () => {
     });
 
     describe('Default', () => {
+        test('new profiles use sentence card mappings while saved mappings and shortcuts survive an update', async () => {
+            const optionsUtil = new OptionsUtil();
+            await optionsUtil.prepare();
+            const options = optionsUtil.getDefault();
+            const {anki, inputs} = options.profiles[0].options;
+            const [expression, reading, kanji] = anki.cardFormats;
+            expect(expression).toMatchObject({name: 'Expression', type: 'term', deck: '', model: 'Japanese sentences'});
+            // Alt+R and Alt+K rely on these slots even before the user configures them.
+            expect(anki.cardFormats.slice(1)).toStrictEqual([
+                {name: 'Reading', icon: 'small-circle', deck: '', model: '', fields: {}, type: 'term'},
+                {name: 'Kanji', icon: 'big-circle', deck: '', model: '', fields: {}, type: 'kanji'},
+            ]);
+            expect(expression.fields.VocabKanji.value).toBe('{expression}');
+            expect(expression.fields.SentFurigana.value).toBe('');
+            expect(expression.fields.VocabAudio.value).toBe('{audio}');
+            expect(expression.fields.Notes.value).toBe('{dictionary}');
+            expect(inputs.hotkeys.filter(({action}) => action === 'addNote')).toMatchObject([
+                {argument: '0', key: 'KeyE', modifiers: ['alt'], enabled: true},
+                {argument: '1', key: 'KeyR', modifiers: ['alt'], enabled: true},
+                {argument: '2', key: 'KeyK', modifiers: ['alt'], enabled: true},
+            ]);
+            expect(anki.checkForDuplicates).toBe(false);
+            const navigation = inputs.hotkeys.filter(({action, argument}) => (
+                (action === 'previousEntry' || action === 'nextEntry') && argument === '1'
+            ));
+            expect(navigation.map(({key, modifiers}) => [key, modifiers])).toEqual([
+                ['KeyK', ['shift']], ['KeyJ', ['shift']],
+            ]);
+
+            // A defaults change must not replace a saved deck or an existing navigation binding.
+            reading.model = 'Japanese sentences';
+            reading.fields.VocabKanji = {value: '{reading}', overwriteMode: 'coalesce'};
+            kanji.model = 'Japanese kanji';
+            expression.deck = 'My deck';
+            // Users who supply their own audio can leave the field blank.
+            expression.fields.VocabAudio.value = '';
+            navigation[0].key = 'ArrowUp';
+            navigation[0].modifiers = ['alt'];
+            const updated = await optionsUtil.update(structuredClone(options));
+            expect(updated).toEqual(options);
+        });
+
         /** @type {((options: import('options-util').IntermediateOptions) => void)[]} */
         const data = [
             (options) => options,
