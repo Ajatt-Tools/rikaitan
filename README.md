@@ -2,7 +2,9 @@
 
 [![Get Rikaitan for Firefox](<https://img.shields.io/badge/stable-rikaitan?logo=Firefox&style=for-the-badge&color=orange&label=get%20rikaitan%20for%20firefox%20(stable)>)](https://github.com/Ajatt-Tools/rikaitan/releases/latest/download/rikaitan-firefox-selfhosted.xpi)
 [![Get Rikaitan for Chrome](<https://img.shields.io/chrome-web-store/v/pnjdahdadbkhcfamabafkjbjblbgkodk?logo=Google%20Chrome&style=for-the-badge&logoColor=lightblue&color=lightblue&label=get%20rikaitan%20for%20chrome%20(stable)>)](https://chrome.google.com/webstore/detail/rikaitan/pnjdahdadbkhcfamabafkjbjblbgkodk)
-[![Chat](https://img.shields.io/badge/chat-join-green?style=for-the-badge&logo=Element&logoColor=green)](https://tatsumoto.neocities.org/blog/join-our-community)
+[![Chat](https://img.shields.io/badge/chat-join-green?style=for-the-badge&logo=Telegram&logoColor=green)](https://tatsumoto-ren.github.io/blog/join-our-community.html)
+[![Donate](https://img.shields.io/badge/support-developer-orange?style=for-the-badge&logo=monero)](https://tatsumoto-ren.github.io/blog/donating-to-tatsumoto.html)
+[![Channel](https://shields.io/badge/channel-subscribe-blue?style=for-the-badge&logo=telegram&color=3faee8)](https://t.me/ajatt_tools)
 
 # Visit [rikaitan wiki](https://rikaitan.github.io) to learn more!
 
